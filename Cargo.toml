@@ -1,0 +1,31 @@
+[package]
+name = "varlinkfs"
+version = "0.1.0"
+edition = "2024"
+description = "A FUSE filesystem providing variant symlinks that resolve based on process environment variables"
+license = "MIT"
+repository = "https://github.com/cccheng/varlinkfs"
+keywords = ["fuse", "filesystem", "symlink", "variant"]
+categories = ["filesystem"]
+
+[dependencies]
+fuser = { version = "0.16", default-features = false }
+libc = "0.2"
+log = "0.4"
+env_logger = "0.11"
+clap = { version = "4", features = ["derive"] }
+regex = "1"
+thiserror = "2"
+nix = { version = "0.29", features = ["user", "fs", "process"] }
+ctrlc = "3"
+
+[dev-dependencies]
+tempfile = "3"
+
+[[bin]]
+name = "varlinkfs"
+path = "src/main.rs"
+
+[profile.release]
+lto = true
+strip = true
