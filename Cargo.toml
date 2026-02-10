@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2024"
 description = "A FUSE filesystem providing variant symlinks that resolve based on process environment variables"
 license = "MIT"
+readme = "README.md"
 repository = "https://github.com/cccheng/varlinkfs"
 keywords = ["fuse", "filesystem", "symlink", "variant"]
 categories = ["filesystem"]
