@@ -38,7 +38,13 @@ sudo dnf install fuse fuse-devel
 
 ## Installation
 
-Clone and build from source:
+### From crates.io
+
+```bash
+cargo install varlinkfs
+```
+
+### From source
 
 ```bash
 git clone https://github.com/cccheng/varlinkfs.git
